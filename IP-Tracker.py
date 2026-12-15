@@ -5,7 +5,11 @@
 # Brand: Smart Hacker
 # Python 3 | Termux / Linux / Windows
 # ============================================================
-
+# Copyright (C) 2026 Mohsin Khan
+# This program is free software under GNU GPL v3.0 or later.
+# You may redistribute and modify it under the license terms.
+# This program comes WITHOUT ANY WARRANTY.
+# See the LICENSE file for details.
 import html
 import ipaddress
 import json
